@@ -9,7 +9,7 @@ and climate anomalies using Python-based data analysis tools.
 
 ## Key Findings
 
-- Global average land temperature rose by **X°C** between 1900 and 2013
+- Global average land temperature rose by **+1.18°C** between 1900 and 2013
 - **5 statistically significant anomaly years** detected using 2σ threshold — 
   majority post-1980
 - **Asia** shows the steepest regional warming trajectory since 1980
